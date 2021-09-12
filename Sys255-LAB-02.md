@@ -4,4 +4,6 @@ Today was spent setting up the ACTIVE DIRECTORY computer for use in creating and
 
 <a href="https://drive.google.com/uc?export=view&id=1BC1CDGURNMSpfosgI69CNbd3xicnBcvJ"><img src="https://drive.google.com/uc?export=view&id=1BC1CDGURNMSpfosgI69CNbd3xicnBcvJ" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
-1BC1CDGURNMSpfosgI69CNbd3xicnBcvJ
+Now go to ADDS and manage the Active Directory Users and Computers. Under the Users tab, create a new user. Fill out the required naming information, but have the logon name be the first name dot the last name, and if it is an admin account, add "-adm" at the end of it. Then right click on the user after creating it, and add it to a group (Done only if the user is to be an admin). Enter the object name to be "Domain Admins" and then click check names, then click OK. 
+
+Now we get the workstation set up and connected to the domain. First, is to change the IPv4 settings on the workstation such that the DNS is now set to 10.0.5.5. After that, it becomes simple to add the computer to the domain, as one must simply get to the Control Panel, go to System Properties, and then click "Change..." next to changing its domain, defining the domain as "zach" (or whatever the domain name is minus the TLD), and then simply logging in with an Active Directory administrator account when prompted. Then restart and BAM, the workstation is connected to the domain now!
