@@ -5,3 +5,7 @@ I used the command “nmtui” to open the tool to set up the IP address. From t
 Adding a User
 
 To add a user, simply use the command "sudo useradd [USERNAME]" to add the user. To give that user a password, type "sudo passwd [USERNAME]". To make an admin user, type "useradd -aG wheel [USERNAME]" instead of "sudo useradd [USERNAME]" when first making the user. Then do the password thing as usual.
+
+Secure Shelling into DHCP01
+
+From your workstation, open Powershell. Then, type "ssh zach@dhcp01-zach" and then confirm the connection by typing "yes". It will then ask you for the user's (zach's in this case) password. After typing it in correctly, the Powershell window will display the bash command prompt of the DHCP system in the zach account. 
