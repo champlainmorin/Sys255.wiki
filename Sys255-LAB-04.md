@@ -5,7 +5,9 @@ The first command to start setting up DHCP is "sudo yum install dhcp". This down
 subnet 10.0.5.0 netmask 255.255.255.0 {
       option routers 10.0.5.2;
       option subnet-mask 255.255.255.0;
-      option domain-name "zach.local"; # Or whatever the domain name is.
+
+***
+option domain-name "zach.local"; # Or whatever the domain name is.
       option domain-name-servers 10.0.5.5;
       default-lease-time 3600;
       max-lease-time 14400;
