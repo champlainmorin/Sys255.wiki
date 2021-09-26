@@ -9,4 +9,6 @@ Here are some quick and simple commands to get started:
 "chmod ugo-rwx [file or directory name]" this removes all permissions from the item such that no one can access it.
 "chmod ugo+rwx [file or directory name]" this adds all permissions to everyone for the given item.
 
+Here's how to change ownership: "chown [username] [file or directory name]".
+
 Remember, the plus adds the permissions, and the minus gets rid of the permissions.
