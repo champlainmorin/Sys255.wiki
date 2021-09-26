@@ -12,4 +12,6 @@ max-lease-time 14400;
 range 10.0.5.100 10.0.5.150;
 }
 
-Then make sure to write the buffer to the file in vim. 
+Then make sure to write the buffer to the file in vim. Next, run the command "systemctl start dhcpd" and then "systemctl enable dhcpd". The first one starts the program, and the next one ensures it runs at start up. Then, run the command "firewall-cmd --add-service=dhcp --permanent" and "firewall-cmd --reload".
+
+And there we go! For number five on the lab, here are three other items related to DHCP.
