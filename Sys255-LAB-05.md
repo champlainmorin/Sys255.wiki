@@ -1,0 +1,1 @@
+I will follow all of my previous wiki entries in order to fully complete the assessment. This will start with setting up my firewall, the various connections for every computer, setting up AD first for a static IP, then the DHCP server for the wks01, and finally the wks and AD fully setting up. Easy peasy. 
