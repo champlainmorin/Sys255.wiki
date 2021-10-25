@@ -17,3 +17,16 @@ In the All Servers tab of Server Manager, click on FS01 and right click on it. T
 
 Opening Firewall on FS01
 
+VERY IMPORTANT, in FS01 (which is Windows Server Core), run the command 'netsh advfirewall firewall set rule group="Remote File Server Resource Manager Management" new enable=yes'. MAKE SURE TO REMEMBER TO WRITE FIREWALL TWICE, ONCE IN ADVFIREWALL AND THEN RIGHT AFTER; FIREWALL. DON'T MAKE THAT MISTAKE AGAIN, DOUBLE CHECK COMMANDS COMPLETELY! 
+
+Using FSRM from AD
+
+Now when in the File and Storage Services tab of the Server Manager, you should be able to right click FS01 and open the File Server Resource Manager. If it doesn't work, you ran the command wrong! 
+
+Creating a Share on FS01
+
+In the same File and Storage Services tab, right click the open area under the shares word. Then click new share. Choose FS01 from the list, and then go through creating the share with a name and make sure to write down or remember the remote path to the share, along with the local path if you are using it locally. You can then set the share settings such that only a certain group or user can open it, which in the lab was a group named Sales-Users. 
+
+More Group Policy
+
+Getting group policy to apply is the bane of my existence. It wasn't hard to make a GP with mapping the network drive on login, but applying it was. I ended up creating and linking the GP under the SYS255 OU, and then it magically worked, but when it was in the groups OU, it didn't. Don't know what I did wrong.
