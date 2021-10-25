@@ -4,7 +4,7 @@ I used the command “nmtui” to open the tool to set up the IP address. From t
 
 Adding a User
 
-To add a user, simply use the command "sudo useradd [USERNAME]" to add the user. To give that user a password, type "sudo passwd [USERNAME]". To make an admin user, type "useradd -aG wheel [USERNAME]" instead of "sudo useradd [USERNAME]" when first making the user. Then do the password thing as usual. To add a user to an existing group, use the command "usermod -a -G [GROUPNAME] [USERNAME]".
+To add a user, simply use the command "sudo useradd [USERNAME]" to add the user. To give that user a password, type "sudo passwd [USERNAME]". To add a user to an existing group, use the command "usermod -a -G [GROUPNAME] [USERNAME]". So for an admin, do "usermod -a -G wheel [USERNAME]" to an existing user.
 
 Secure Shelling into DHCP01
 
