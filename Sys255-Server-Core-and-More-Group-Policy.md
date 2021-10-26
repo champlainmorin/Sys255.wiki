@@ -30,3 +30,5 @@ In the same File and Storage Services tab, right click the open area under the s
 More Group Policy
 
 Getting group policy to apply is the bane of my existence. It wasn't hard to make a GP with mapping the network drive on login, but applying it was. I ended up creating and linking the GP under the SYS255 OU, and then it magically worked, but when it was in the groups OU, it didn't. Don't know what I did wrong.
+
+PLEASE SET DNS TO BE YOUR AD AND NOT YOUR FIREWALL FOR THE LOVE OF GOD
