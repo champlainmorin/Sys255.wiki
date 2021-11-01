@@ -1,1 +1,3 @@
-Note I found: 
+To begin setting up the webserver, run the command, "sudo yum install httpd". This installs Apache for you on your Linux system. Then to add the services like HTTPS and HTTP, you run the command "sudo firewall-cmd --add-service=[SERVICE NAME, LIKE 'HTTP' OR 'HTTPS'] --permanent". Then after running the command twice, one for HTTP and one for HTTPS, then you can enable and start httpd through the command "sudo systemctl enable httpd" and "sudo systemctl start httpd".
+
+From here, you have to remove the Apache test page (~/etc/httpd/conf.d/welcome) and then you can start creating HTML in "~/var/www/html/" and name it index.html. Or you could use PHP, which requires the command, "sudo yum install php" and then from there one must restart httpd with "sudo systemctl restart httpd". Then you can create PHP in the same directory with the PHP postfix. 
