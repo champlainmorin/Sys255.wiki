@@ -1,4 +1,4 @@
-Write up without links:
+## Creating a WordPress Blog in CentOS 7 with LAMP Stack
 
 Ensure yum is up to date with the commands, “yum clean all” and “yum update”.
 Then run the command, “sudo yum install httpd”, and the following commands: “sudo firewall-cmd --permanent --add-service=http -add-service=https” This sets up Apache and the firewall to allow web traffic through.
