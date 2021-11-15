@@ -4,8 +4,7 @@ Ensure yum is up to date with the commands, “yum clean all” and “yum updat
 Then run the command, “sudo yum install httpd”, and the following commands: “sudo firewall-cmd --permanent --add-service=http -add-service=https” This sets up Apache and the firewall to allow web traffic through.
 Now it’s time to enable and start Apache with, “sudo systemctl start httpd” and “sudo systemctl enable httpd”. Just remember to remove the default home page that Apache comes with.
 
-MySQL time! Run the commands “sudo yum -y install mariadb-server” and “sudo systemctl start mariadb” and “sudo systemctl enable mariadb”
-To secure MySQL, run the following, “mysql_secure_installation”, this is the entire command, and if it doesn’t work, try using sudo. 
+MySQL time! Run the commands “sudo yum -y install mariadb-server” and “sudo systemctl start mariadb” and “sudo systemctl enable mariadb” 
 Now PHP is where things get tricky. The default installation for PHP for CentOS7 doesn’t work properly, so there is a special set of commands necessary to install the latest version. First, run, “sudo yum install epel-release”, then add the repo with this command, “sudo yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm”. Make sure to also install the yum-utils package with the command, “sudo yum install yum-utils”. Now that the new repo is added, it must be enabled. This is done with the command “sudo yum-config-manager --enable remi-php72” and then, “sudo yum update”. 
 
 To finally install PHP 7.2, run the command, “sudo yum install php72” and now restart httpd in order to have it recognize the new PHP.
