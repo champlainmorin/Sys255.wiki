@@ -1,0 +1,3 @@
+To add a Windows machine to the AD, just go to Control Panel > System and Security > System, and then click on Change settings for the Computer Name and Domain area. From here ensure you change the hostname to what you want it to be and then change the domain to the domain that you are connecting to, and log in with a domain admin account. 
+
+For the Firewall on Windows, go to Control Panel > System and Security > Windows Defender Firewall, and then click "Advanced Settings". In the advanced settings, ensure the rules for "File and Printer Sharing (Echo Request - ICMPv4-In)" are both enabled. 
